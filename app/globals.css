@@ -1,26 +1,122 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-obsidian: #040812;
+  --bg-surface: #081021;
+  --bg-elevated: #0d182f;
+  --accent-cyan: #00d8ff;
+  --accent-blue: #1d6bff;
+  --accent-emerald: #22ff88;
+  --accent-gold: #ffd43b;
+  --ink-primary: #f1f7ff;
+  --ink-secondary: #95aacb;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-obsidian);
+  --color-foreground: var(--ink-primary);
+  --font-sans: var(--font-chakra), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: #040812;
+  color: #f1f7ff;
+  scroll-padding-top: 112px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #040812;
+  color: #f1f7ff;
+  overflow-x: hidden;
+}
+
+/* Hide scrollbars cleanly for horizontal telemetry bar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Supersonic custom animations */
+@keyframes sonic-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sonic-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes sonic-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes sonic-drift {
+  0%,
+  100% {
+    transform: translateX(0px);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateX(28px);
+    opacity: 1;
+  }
+}
+
+@keyframes sonic-pulse-slow {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-sonic-spin {
+  animation: sonic-spin 24s linear infinite;
+}
+
+.animate-sonic-spin-reverse {
+  animation: sonic-spin-reverse 32s linear infinite;
+}
+
+.animate-sonic-float {
+  animation: sonic-float 5.2s ease-in-out infinite;
+}
+
+.animate-sonic-drift {
+  animation: sonic-drift 9s ease-in-out infinite;
+}
+
+.animate-sonic-pulse-slow {
+  animation: sonic-pulse-slow 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sonic-spin,
+  .animate-sonic-spin-reverse,
+  .animate-sonic-float,
+  .animate-sonic-drift,
+  .animate-sonic-pulse-slow {
+    animation: none;
+  }
 }

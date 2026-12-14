@@ -633,17 +633,65 @@ export default function Home() {
 
             <div className="relative z-10 mx-auto max-w-[1200px] px-4 sm:px-6">
               <ScrollReveal>
-                <div className="max-w-2xl">
-                  <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#22FF88]">
-                    JOIN THE PRIDE · OFFICIAL CHANNELS
-                  </p>
-                  <h2 className="mt-1.5 text-3xl font-bold uppercase tracking-[0.03em] text-[#F1F7FF] sm:text-4xl">
-                    Run With the Jungle
-                  </h2>
-                  <p className="mt-2.5 text-base text-[#95AACB]">
-                    Memes, raids, alpha drops, and supersonic community energy.
-                    Only trust the official Catsonic links below.
-                  </p>
+                <div className="grid grid-cols-1 items-center gap-8 rounded-lg border border-[#00D8FF]/20 bg-[#081021]/90 p-5 sm:p-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-12">
+                  <div>
+                    <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#22FF88]">
+                      JOIN THE PRIDE · OFFICIAL CHANNELS
+                    </p>
+                    <h2 className="mt-1.5 text-3xl font-bold uppercase tracking-[0.03em] text-[#F1F7FF] sm:text-4xl">
+                      Run With the Jungle
+                    </h2>
+                    <p className="mt-3 max-w-xl text-base leading-relaxed text-[#95AACB]">
+                      Memes, raids, alpha drops, and supersonic community
+                      energy. Strap in and keep pace with the fastest cat on
+                      Solana — only trust the official Catsonic links below.
+                    </p>
+                    <div className="mt-6 flex flex-wrap items-center gap-3">
+                      <a
+                        href={TOKEN_CONFIG.links.telegram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded bg-[#22FF88] px-5 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-[#04110A] shadow-[0_0_18px_rgba(34,255,136,0.3)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#4DFF9F]"
+                      >
+                        <TelegramIcon className="h-4 w-4" />
+                        Join Telegram
+                      </a>
+                      <a
+                        href={TOKEN_CONFIG.links.x}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded border border-[#00D8FF]/35 bg-[#0A152B] px-5 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-[#F1F7FF] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#00D8FF] hover:text-[#00D8FF]"
+                      >
+                        <XSocialIcon className="h-3.5 w-3.5" />
+                        Follow @catsoniccrypto
+                      </a>
+                    </div>
+                  </div>
+
+                  {/* Featured Catsonic Action Artwork (added-img.jpg) */}
+                  <div className="group relative mx-auto w-full max-w-[340px] overflow-hidden rounded-lg border border-[#00D8FF]/35 bg-[#050B18] p-1.5 shadow-[0_18px_45px_rgba(0,0,0,0.5)]">
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute left-0 top-0 z-20 h-4 w-4 border-l-2 border-t-2 border-[#22FF88]"
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute bottom-0 right-0 z-20 h-4 w-4 border-b-2 border-r-2 border-[#FFD43B]"
+                    />
+                    <div className="relative aspect-square w-full overflow-hidden rounded">
+                      <Image
+                        src={TOKEN_CONFIG.images.supersonicRun}
+                        alt="Catsonic sprinting at supersonic speed past golden rings"
+                        fill
+                        sizes="(max-width: 1024px) 340px, 340px"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#040812]/70 via-transparent to-transparent" />
+                      <span className="absolute bottom-2.5 left-2.5 rounded bg-[#040812]/85 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#FFD43B] backdrop-blur-sm">
+                        FULL SPEED // $CATSONIC
+                      </span>
+                    </div>
+                  </div>
                 </div>
 
                 {/* 4-Column Social Card Grid (matching WildCatCoin .links-grid) */}

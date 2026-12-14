@@ -9,7 +9,7 @@ export const TOKEN_CONFIG = {
   dexPairId: "fwrjjecnonkfzhenjarasjfhqlkaecqdlnjbaogw9rf8",
   links: {
     x: "https://www.x.com/catsoniccrypto",
-    telegram: "https://t.me/+ARlweAb_ma5lMjMx",
+    telegram: "https://t.me/+JDbfcXtG7V5mZjQ0",
     community: "https://t.me/+VNiR_uT-mTVhYWZk",
     dexscreener:
       "https://dexscreener.com/solana/fwrjjecnonkfzhenjarasjfhqlkaecqdlnjbaogw9rf8",
@@ -26,6 +26,7 @@ export const TOKEN_CONFIG = {
     mascot: "/images/IMG-20261214-WA0005.jpg",
     jungleSprint: "/images/catsonic-jungle-sprint.jpg",
     kingArena: "/images/catsonic-king-arena.jpg",
+    supersonicRun: "/images/added-img.jpg",
   },
 } as const;
 
